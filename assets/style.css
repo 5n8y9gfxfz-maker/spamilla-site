@@ -1,0 +1,48 @@
+/* Spamilla site — India palette tokens, iOS-ish, no JS */
+:root{
+  --saffron:#FF9933; --white:#FFFFFF; --green:#138808; --green-dark:#0E6606;
+  --navy:#000080; --ink:#1C1C1E; --muted:#636366;
+  --bg:#FFFFFF; --surface:#FFFFFF; --card:#F5F5F7; --text:#1C1C1E;
+  --border:#E3E3E8; --link:var(--navy);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0A0A0F; --surface:#0A0A0F; --card:#15151C; --text:#F2F2F7;
+    --muted:#9A9AA2; --border:#26262E; --navy:#9BB0FF; --green:#4Fce54; --link:#9BB0FF;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  line-height:1.5; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--link)}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:10}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px;border-radius:6px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.nav{padding:20px 0}
+.word{font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
+.word s{text-decoration-thickness:2px}
+main{padding:8px 0 48px}
+.hero{padding:48px 0 32px;text-align:center}
+.hero h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:.2em 0;letter-spacing:-.03em}
+.hero p.lede{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);max-width:40ch;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--navy);color:#fff;border:0;border-radius:12px;
+  padding:14px 22px;font-size:1rem;font-weight:600;text-decoration:none;min-height:44px}
+.btn[disabled],.btn.disabled{background:var(--card);color:var(--muted);cursor:not-allowed}
+.badge{display:inline-block;background:var(--saffron);color:#1C1C1E;font-weight:700;
+  font-size:.8rem;padding:4px 10px;border-radius:999px;margin-bottom:16px}
+.steps{display:grid;gap:16px;grid-template-columns:1fr;margin:32px 0}
+@media(min-width:640px){.steps{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}
+.card h3{margin:.2em 0 .4em;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.n{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;
+  border-radius:8px;background:var(--green);color:#fff;font-weight:700;font-size:.9rem}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.85rem}
+footer a{color:var(--link)}
+.tm{margin-top:10px;font-size:.78rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
