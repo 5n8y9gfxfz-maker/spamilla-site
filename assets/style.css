@@ -3,12 +3,13 @@
   --saffron:#FF9933; --white:#FFFFFF; --green:#138808; --green-dark:#0E6606;
   --navy:#000080; --ink:#1C1C1E; --muted:#636366;
   --bg:#FFFFFF; --surface:#FFFFFF; --card:#F5F5F7; --text:#1C1C1E;
-  --border:#E3E3E8; --link:var(--navy);
+  --border:#E3E3E8; --link:var(--navy); --on-navy:#FFFFFF; --on-green:#FFFFFF;
 }
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#0A0A0F; --surface:#0A0A0F; --card:#15151C; --text:#F2F2F7;
-    --muted:#9A9AA2; --border:#26262E; --navy:#9BB0FF; --green:#4Fce54; --link:#9BB0FF;
+    --muted:#9A9AA2; --border:#26262E; --navy:#9BB0FF; --green:#4FCE54; --link:#9BB0FF;
+    --on-navy:#0A0A0F; --on-green:#0A0A0F;
   }
 }
 *{box-sizing:border-box}
@@ -19,18 +20,23 @@ body{
   line-height:1.5; -webkit-font-smoothing:antialiased;
 }
 a{color:var(--link)}
-.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:10}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:var(--on-navy);padding:.6rem 1rem;border-radius:8px;z-index:10}
 .skip:focus{left:1rem;top:1rem}
 :focus-visible{outline:3px solid var(--saffron);outline-offset:2px;border-radius:6px}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 header.nav{padding:20px 0}
-.word{font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
+header.nav .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+header.nav nav,.flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
+header.nav nav a,.flinks a{padding:10px 0;font-size:.95rem}
+.flinks{margin-bottom:12px}
+.word{color:var(--text);text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
 .word s{text-decoration-thickness:2px}
 main{padding:8px 0 48px}
 .hero{padding:48px 0 32px;text-align:center}
 .hero h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:.2em 0;letter-spacing:-.03em}
 .hero p.lede{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);max-width:40ch;margin:0 auto 24px}
-.btn{display:inline-block;background:var(--navy);color:#fff;border:0;border-radius:12px;
+button.btn{font-family:inherit}
+.btn{display:inline-block;background:var(--navy);color:var(--on-navy);border:0;border-radius:12px;
   padding:14px 22px;font-size:1rem;font-weight:600;text-decoration:none;min-height:44px}
 .btn[disabled],.btn.disabled{background:var(--card);color:var(--muted);cursor:not-allowed}
 .badge{display:inline-block;background:var(--saffron);color:#1C1C1E;font-weight:700;
@@ -41,8 +47,29 @@ main{padding:8px 0 48px}
 .card h3{margin:.2em 0 .4em;font-size:1.1rem}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
 .n{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;
-  border-radius:8px;background:var(--green);color:#fff;font-weight:700;font-size:.9rem}
+  border-radius:8px;background:var(--green);color:var(--on-green);font-weight:700;font-size:.9rem}
 footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.85rem}
 footer a{color:var(--link)}
 .tm{margin-top:10px;font-size:.78rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+h1{font-size:clamp(2rem,6vw,2.8rem);letter-spacing:-.03em;line-height:1.15}
+h2{font-size:1.5rem;margin-top:2rem;letter-spacing:-.01em}
+section{margin-top:40px}
+.hero{margin-top:0}
+.fine{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+.ticks{padding-left:1.2rem}
+.ticks li,main li{margin:.4em 0}
+.prose{max-width:720px}
+.draft{background:var(--card);border:1px solid var(--border);border-left:6px solid var(--saffron);border-radius:12px;padding:12px 16px}
+details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:4px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+details p{margin:0 0 14px;color:var(--muted)}
+.illo{width:100%;max-width:340px;height:auto;margin-top:32px}
+.i-body{fill:var(--card);stroke:var(--border);stroke-width:2}
+.i-row{fill:var(--bg);stroke:var(--border)}
+.i-h{font:700 12px system-ui,sans-serif;fill:var(--text)}
+.i-t{font:600 11px system-ui,sans-serif;fill:var(--text)}
+.i-s{font:11px system-ui,sans-serif;fill:var(--muted)}
+.i-g{fill:var(--green)}
+.i-s2{fill:var(--saffron)}

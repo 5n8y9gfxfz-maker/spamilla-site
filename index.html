@@ -3,53 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spamilla — unsubscribe, verified</title>
-<meta name="description" content="Spamilla finds the subscriptions in your inbox, lets you choose, unsubscribes, checks it worked, and sends future mail from those senders to Spam. Coming soon.">
+<title>Spamilla: unsubscribe, verified</title>
+<meta name="description" content="Spamilla finds the subscriptions in your inbox, lets you choose, unsubscribes, checks that it worked, and sends future mail from those senders to Spam. Coming soon.">
 <meta name="color-scheme" content="light dark">
-<meta property="og:title" content="Spamilla">
-<meta property="og:description" content="Finds subscriptions, unsubscribes, keeps score.">
+<meta property="og:title" content="Spamilla: unsubscribe, verified">
+<meta property="og:description" content="Spamilla finds the subscriptions in your inbox, lets you choose, unsubscribes, checks that it worked, and sends future mail from those senders to Spam. Coming soon.">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="assets/favicon-light.png" media="(prefers-color-scheme: light)">
-<link rel="icon" type="image/png" href="assets/favicon-dark.png" media="(prefers-color-scheme: dark)">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<meta property="og:image" content="assets/og-image.png">
-<link rel="stylesheet" href="assets/style.css">
+<meta property="og:image" content="https://spamilla.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon-light.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="/assets/favicon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap">
-  <span class="word">spam<s>illa</s></span>
+  <a class="word" href="/">spam<s>illa</s></a>
+  <nav aria-label="Main">
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+    <a href="/support/">Support</a>
+    <a href="/data-deletion/">Data and deletion</a>
+  </nav>
 </div></header>
 
 <main id="main"><div class="wrap">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-h">
     <span class="badge">Coming soon</span>
-    <h1>Unsubscribe, verified.</h1>
-    <p class="lede">Spamilla finds the subscriptions in your inbox, lets you choose, unsubscribes, checks that it actually worked, and sends future mail from those senders to Spam.</p>
-    <a class="btn disabled" aria-disabled="true" role="button" tabindex="-1">Coming soon on iPhone, Mac and Android</a>
+    <h1 id="hero-h">Spamilla</h1>
+    <p class="lede">Spamilla finds the subscriptions in your inbox, lets you choose, unsubscribes, checks that it worked, and sends future mail from those senders to Spam.</p>
+    <button class="btn disabled" type="button" disabled>Coming soon on iPhone, Mac and Android</button>
+    <svg class="illo" role="img" aria-labelledby="illo-t illo-d" viewBox="0 0 320 200">
+  <title id="illo-t">Illustration of Spamilla's triage list</title>
+  <desc id="illo-d">A phone-style list of three invented senders, each with a Keep, Unsubscribe or Block choice.</desc>
+  <rect x="60" y="6" width="200" height="188" rx="22" class="i-body"/>
+  <rect x="76" y="40" width="168" height="44" rx="10" class="i-row"/>
+  <rect x="76" y="92" width="168" height="44" rx="10" class="i-row"/>
+  <rect x="76" y="144" width="168" height="38" rx="10" class="i-row"/>
+  <text x="76" y="28" class="i-h">Subscriptions</text>
+  <text x="86" y="58" class="i-t">Daily Crumbs Weekly</text><text x="86" y="75" class="i-s">Unsubscribe</text>
+  <text x="86" y="110" class="i-t">Example Outfitters</text><text x="86" y="127" class="i-s">Keep</text>
+  <text x="86" y="167" class="i-t">Fictional Deals Co.</text>
+  <circle cx="226" cy="62" r="9" class="i-g"/><circle cx="226" cy="114" r="9" class="i-s2"/><circle cx="226" cy="163" r="9" class="i-g"/>
+</svg>
+    <p class="fine">Illustration only. Sender names are invented.</p>
   </section>
 
   <section aria-labelledby="how">
     <h2 id="how">How it works</h2>
     <div class="steps">
       <div class="card"><span class="n">1</span><h3>Scan</h3><p>Groups your mail by sender and spots the bulk and newsletter senders. Your mail stays on your device.</p></div>
-      <div class="card"><span class="n">2</span><h3>Decide</h3><p>Keep, unsubscribe, or block — per sender. Nothing happens until you confirm.</p></div>
-      <div class="card"><span class="n">3</span><h3>Keep them gone</h3><p>Spamilla verifies the unsubscribe and sends future mail from those senders to Spam. Everything can be undone.</p></div>
+      <div class="card"><span class="n">2</span><h3>Decide</h3><p>Keep, unsubscribe, or block, one sender at a time. Nothing happens until you confirm.</p></div>
+      <div class="card"><span class="n">3</span><h3>Keep them gone</h3><p>Spamilla checks the unsubscribe and sends future mail from those senders to Spam. Everything can be undone.</p></div>
     </div>
   </section>
 
   <section aria-labelledby="diff">
-    <h2 id="diff">What's different</h2>
-    <p>It verifies the outcome instead of assuming. It keeps a ledger of every decision. It follows through by sending future mail to Spam. And every action can be undone.</p>
+    <h2 id="diff">What is different</h2>
+    <ul class="ticks">
+      <li><strong>It verifies the outcome</strong> instead of assuming the unsubscribe worked.</li>
+      <li><strong>It keeps a ledger</strong> of every decision, so you can see what happened.</li>
+      <li><strong>It follows through</strong> by sending future mail from those senders to Spam.</li>
+      <li><strong>Everything can be undone.</strong></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="device">
+    <h2 id="device">Your mail stays on your device</h2>
+    <p>There are no Spamilla servers, no analytics and no ads. Spamilla talks to your mail provider directly from your phone or computer.</p>
+    <p>What access the app asks for, in plain words:</p>
+    <ul>
+      <li><strong>Gmail:</strong> permission to read message headers and details such as the sender and the unsubscribe link, so it can group your subscriptions; and permission to create filters and labels, so future mail from senders you chose goes to Spam.</li>
+      <li><strong>iCloud, Yahoo, Fastmail and other IMAP providers:</strong> an app-specific password that you create. It is kept in your device's secure storage and is used only to talk to your mail provider.</li>
+    </ul>
+    <p><a href="/privacy/">Read the full privacy policy</a></p>
+  </section>
+
+  <section aria-labelledby="limits">
+    <h2 id="limits">Honest limits</h2>
+    <ul>
+      <li>Some senders ignore unsubscribe requests. Spamilla checks and tells you, and then sends their mail to Spam.</li>
+      <li>On iPhone, background checks are best-effort, so Gmail filters do the enforcing.</li>
+      <li>Spamilla never permanently deletes your mail.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="works">
+    <h2 id="works">Works with</h2>
+    <p>Gmail, and IMAP providers such as iCloud, Yahoo and Fastmail.</p>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Questions</h2>
+    <details><summary>Does it read my email?</summary><p>It reads message headers (sender, subject, date and the unsubscribe details) on your device to find subscriptions. Message bodies are fetched only when needed and are not kept. Nothing is sent to Spamilla.</p></details>
+    <details><summary>Is it free?</summary><p>Pricing has not been announced yet. This page will say when it is.</p></details>
+    <details><summary>Is unsubscribing safe?</summary><p>Spamilla sends unsubscribe requests only to the sender's own official unsubscribe link, from your device, and only after you confirm. It never opens links inside the message itself.</p></details>
+    <details><summary>What if I change my mind?</summary><p>Every action can be undone. Mail moved to Spam can be moved back, and you can undo from the ledger.</p></details>
+    <details><summary>Why not just use my mail app's Unsubscribe button?</summary><p>That button is a good option for one message. Spamilla is for doing many senders at once, checking that each one actually stopped, and keeping a record. You can use both.</p></details>
+    <details><summary>How do I remove access?</summary><p>Use Settings, then Disconnect and wipe, in the app. You can also revoke access from your Google account's permissions page. See <a href="/data-deletion/">Data and deletion</a>.</p></details>
   </section>
 </div></main>
 
 <footer><div class="wrap">
+  <nav aria-label="Footer" class="flinks">
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+    <a href="/support/">Support</a>
+    <a href="/data-deletion/">Data and deletion</a>
+  </nav>
   <div>Questions? <a href="mailto:support@spamilla.com">support@spamilla.com</a></div>
   <div class="tm">Gmail is a trademark of Google LLC. Apple, iPhone, Mac and iCloud are trademarks of Apple Inc. Spamilla is not affiliated with or endorsed by either.</div>
-  <div class="tm">© 2026 Spamilla</div>
+  <div class="tm">&copy; 2026 Spamilla</div>
 </div></footer>
 </body>
 </html>
