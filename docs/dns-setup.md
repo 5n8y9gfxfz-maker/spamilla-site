@@ -57,8 +57,9 @@ Leave **TTL** at the default (e.g. 1 hour / 3600). If you use **Cloudflare**, se
 
 ## Step 3 — email (support@spamilla.com)
 Email uses **MX** records, which do **not** conflict with the A/AAAA records above.
-Full free-forwarding setup (ImprovMX) is in the app repo: `spamilla/docs/setup-guide.md` §5.
-Add those MX + TXT(SPF) records on this same DNS screen.
+Free setup via **iCloud+ Custom Email Domain** (you have iCloud+) is in the app repo:
+`spamilla/docs/setup-guide.md` §5. Add Apple's MX + SPF + apple-domain + DKIM records on this
+same DNS screen (MX does not conflict with the A/AAAA records).
 
 ---
 
